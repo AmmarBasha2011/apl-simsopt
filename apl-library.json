@@ -3,7 +3,7 @@
  "package": "simsopt",
  "version": "1.0.0",
  "title": "مكتبة simsopt للغة APL",
- "description": "مكتبة simsopt للغة APL. كلمات عربية للغة APL تلف حزمة simsopt.",
+ "description": "تحسين أشكال مفاعلات الاندماج بأسماء عربية: الأسطح والملفات.",
  "entry": "simsopt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
